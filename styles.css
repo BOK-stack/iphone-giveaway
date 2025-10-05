@@ -1,0 +1,8 @@
+.wrap{max-width:900px;margin:0 auto;padding:20px;font-family:sans-serif}
+h1 span{color:#0b64d6}
+.hero{padding:20px;background:#f6f8fb;border-radius:10px}
+.entry-form{display:grid;gap:10px;margin-top:20px}
+.entry-form input{padding:8px;border-radius:6px;border:1px solid #ccc}
+button{padding:10px;background:#0b64d6;color:white;border:none;border-radius:6px;cursor:pointer}
+button:hover{background:#094bb5}
+small{color:#666}
